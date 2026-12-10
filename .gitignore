@@ -24,6 +24,3 @@ dist/
 .env
 .env.local
 .env.*.local
-
-# Sample sites: raw AI generations and scratch files stay local
-sites/*/work/
